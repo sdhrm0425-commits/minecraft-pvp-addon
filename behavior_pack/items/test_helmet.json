@@ -2,19 +2,22 @@
   "format_version": "1.21.80",
   "minecraft:item": {
     "description": {
-      "identifier": "pvp:test_helmet"
+      "identifier": "pvp:test_helmet",
+      "menu_category": {
+        "category": "equipment"
+      }
     },
     "components": {
-      "minecraft:icon": "test_helmet",
       "minecraft:display_name": {
-        "value": "テストヘルメット"
+        "value": "Test Helmet"
       },
+      "minecraft:icon": "test_helmet",
       "minecraft:max_stack_size": 1,
       "minecraft:wearable": {
         "slot": "slot.armor.head"
       },
-      "minecraft:durability": {
-        "max_durability": 300
+      "minecraft:armor": {
+        "protection": 2
       }
     }
   }

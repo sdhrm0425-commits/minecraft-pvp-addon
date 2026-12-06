@@ -2,15 +2,15 @@
   "format_version": 2,
   "header": {
     "name": "PvP Custom Armor Resources",
-    "description": "Resources for PvP Custom Armor",
-    "uuid": "1b7d4e92-5a63-4f81-9c20-8e6a3d5f7042",
+    "description": "PvP Custom Armor Resource Pack",
+    "uuid": "ここは今あるUUIDを残す",
     "version": [1, 0, 0],
     "min_engine_version": [1, 21, 80]
   },
   "modules": [
     {
       "type": "resources",
-      "uuid": "6e2a9c41-8d75-4b30-a1f9-3c7e5d2b8046",
+      "uuid": "ここも今あるUUIDを残す",
       "version": [1, 0, 0]
     }
   ]
