@@ -2,10 +2,7 @@
   "format_version": "1.21.80",
   "minecraft:item": {
     "description": {
-      "identifier": "pvp:test_helmet",
-      "menu_category": {
-        "category": "equipment"
-      }
+      "identifier": "pvp:test_helmet"
     },
     "components": {
       "minecraft:icon": "test_helmet",
